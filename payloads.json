@@ -44,11 +44,11 @@
       "version": "v1.11"
     },
     {
-      "name": "PS5 Payload Manager v0.6.4",
-      "filename": "PS5-Payload-Manager_v0.6.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-      "description": "Publie le 28/11/2026 - PS5 Payload Manager - github.com/itsPLK/ps5-payload-manager",
-      "version": "v0.6.4"
+      "name": "PS5 Payload Manager v0.6.5",
+      "filename": "PS5-Payload-Manager_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "description": "Publie le 30/11/2026 - PS5 Payload Manager - github.com/itsPLK/ps5-payload-manager",
+      "version": "v0.6.5"
     }
   ]
 }
