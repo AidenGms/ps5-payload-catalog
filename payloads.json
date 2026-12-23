@@ -9,6 +9,13 @@
       "version": "v1.0.4"
     },
     {
+      "name": "ShadowMount+ 1.17beta13b",
+      "filename": "ShadowMount_1.17beta13b.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "description": "Publie le 23/12/2026 - ShadowMount+ - github.com/drakmor/ShadowMountPlus",
+      "version": "1.17beta13b"
+    },
+    {
       "name": "ShadowMount+ 1.7beta12",
       "filename": "ShadowMount_1.7beta12.elf",
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
@@ -21,13 +28,6 @@
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta11/shadowmountplus.elf",
       "description": "Publie le 29/10/2026 - ShadowMount+ - github.com/drakmor/ShadowMountPlus",
       "version": "1.7beta11"
-    },
-    {
-      "name": "ShadowMount+ 1.7beta10",
-      "filename": "ShadowMount_1.7beta10.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta10/shadowmountplus.elf",
-      "description": "Publie le 28/10/2026 - ShadowMount+ - github.com/drakmor/ShadowMountPlus",
-      "version": "1.7beta10"
     },
     {
       "name": "kstuff v1.6.7",
